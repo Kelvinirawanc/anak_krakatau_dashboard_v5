@@ -1,8 +1,8 @@
 {
     "metadata": {
-        "last_updated": "2026-12-06T06:42:55+07:00",
-        "last_updated_display": "06 December 2026, 06:42 WIB",
-        "data_as_of": "06 December 2026",
+        "last_updated": "2026-12-07T06:41:23+07:00",
+        "last_updated_display": "07 December 2026, 06:41 WIB",
+        "data_as_of": "07 December 2026",
         "scraper": "scrape_anak_krakatau_2026.py",
         "author": "Kelvin Irawan",
         "reference_mode": "adaptive_official_government_discovery",
@@ -45,6 +45,12 @@
         "note": "When a current metric cannot be extracted, the previous JSON value is carried forward and marked in data_quality rather than replaced by a hard-coded historical fallback.",
         "data_quality": {
             "current_fields": [
+                "aviation.route_adjustment.flights",
+                "aviation.route_adjustment.passengers",
+                "aviation.temporarily_closed.flights",
+                "aviation.temporarily_closed.passengers",
+                "aviation.total_affected_flights",
+                "aviation.total_affected_passengers",
                 "event.current_status",
                 "event.status_date",
                 "health.affected_regencies_cities",
@@ -54,12 +60,6 @@
                 "regional_impacts.indonesia_regions"
             ],
             "carried_forward_fields": [
-                "aviation.route_adjustment.flights",
-                "aviation.route_adjustment.passengers",
-                "aviation.temporarily_closed.flights",
-                "aviation.temporarily_closed.passengers",
-                "aviation.total_affected_flights",
-                "aviation.total_affected_passengers",
                 "event.continuous_eruption_duration",
                 "event.continuous_eruption_end",
                 "event.continuous_eruption_start",
@@ -69,11 +69,11 @@
                 "health.ispa_cases"
             ],
             "missing_fields": [],
-            "current_field_count": 7,
-            "carried_forward_field_count": 13,
+            "current_field_count": 13,
+            "carried_forward_field_count": 7,
             "missing_field_count": 0,
             "discovery_source_count": 6,
-            "discovery_candidate_count": 64
+            "discovery_candidate_count": 78
         }
     },
     "event": {
@@ -352,14 +352,14 @@
         {
             "role": "aviation",
             "selection": "selected",
-            "url": "https://bbmkg2.bmkg.go.id/siaran_pers/risiko-tsunami-non-tektonik-terkait-aktivitas-gunung-anak-krakatau/",
-            "title": "Risiko Tsunami Non Tektonik Terkait Aktivitas Gunung Anak Krakatau",
-            "date": "2026-12-05",
-            "organization": "BMKG",
+            "url": "https://www.kemenhub.go.id/post/read/sejumlah-bandara-masih-terdampak-abu-vulkanik-gunung-anak-krakatau,-kemenhub-siapkan-bandara-alternatif",
+            "title": "Berita Umum",
+            "date": null,
+            "organization": "Kementerian Perhubungan",
             "reference_type": "official_government_dynamic_discovery",
             "discovery_method": "linked_page",
-            "relevance_score": 320.16,
-            "role_score": 6.0
+            "relevance_score": 216.0,
+            "role_score": 67.0
         },
         {
             "role": "discovery",
@@ -388,11 +388,22 @@
             "selection": "top_candidate",
             "url": "https://bbmkg2.bmkg.go.id/siaran_pers/risiko-tsunami-non-tektonik-terkait-aktivitas-gunung-anak-krakatau/",
             "title": "Risiko Tsunami Non Tektonik Terkait Aktivitas Gunung Anak Krakatau",
-            "date": "2026-12-05",
+            "date": "2026-12-06",
             "organization": "BMKG",
             "reference_type": "official_government_dynamic_discovery",
             "discovery_method": "linked_page",
             "relevance_score": 320.16
+        },
+        {
+            "role": "discovery",
+            "selection": "top_candidate",
+            "url": "https://www.kemenhub.go.id/post/read/sejumlah-bandara-masih-terdampak-abu-vulkanik-gunung-anak-krakatau,-kemenhub-siapkan-bandara-alternatif",
+            "title": "Berita Umum",
+            "date": null,
+            "organization": "Kementerian Perhubungan",
+            "reference_type": "official_government_dynamic_discovery",
+            "discovery_method": "linked_page",
+            "relevance_score": 216.0
         },
         {
             "role": "discovery",
@@ -408,17 +419,17 @@
         {
             "role": "discovery",
             "selection": "top_candidate",
-            "url": "https://www.nadma.gov.my/bm/media-2/berita",
-            "title": "Portal NADMA - Berita",
+            "url": "https://www.nadma.gov.my/bi/media-en/news",
+            "title": "Portal NADMA - News",
             "date": "2026-12-01",
             "organization": "NADMA / MetMalaysia",
             "reference_type": "official_government_dynamic_discovery",
-            "discovery_method": "linked_page",
-            "relevance_score": 27.81
+            "discovery_method": "configured_listing",
+            "relevance_score": 27.06
         }
     ],
     "discovery": {
-        "generated_at": "2026-12-06T06:42:55+07:00",
+        "generated_at": "2026-12-07T06:41:23+07:00",
         "source_logs": [
             {
                 "source_key": "geologi",
@@ -453,7 +464,7 @@
                         "title": "Kementerian ESDM RI - Site",
                         "date": "2026-12-03",
                         "discovery_method": "linked_page",
-                        "relevance_score": 53.06,
+                        "relevance_score": 52.31,
                         "role_score": {
                             "status": 12.0,
                             "impact": 16.0
@@ -466,7 +477,7 @@
                         "title": "Kementerian ESDM RI - Site",
                         "date": "2026-12-03",
                         "discovery_method": "linked_page",
-                        "relevance_score": 53.06,
+                        "relevance_score": 52.31,
                         "role_score": {
                             "status": 12.0,
                             "impact": 16.0
@@ -501,58 +512,6 @@
                     {
                         "source_key": "geologi",
                         "organization": "Badan Geologi",
-                        "url": "https://geologi.esdm.go.id/",
-                        "title": "kompas di bawah permukaan: play map dan arah ...",
-                        "date": "2026-12-05",
-                        "discovery_method": "linked_page",
-                        "relevance_score": 30.56,
-                        "role_score": {
-                            "status": 25.0,
-                            "impact": 16.0
-                        }
-                    },
-                    {
-                        "source_key": "geologi",
-                        "organization": "Badan Geologi",
-                        "url": "https://geologi.esdm.go.id/",
-                        "title": "kompas di bawah permukaan: play map dan arah ...",
-                        "date": "2026-12-05",
-                        "discovery_method": "linked_page",
-                        "relevance_score": 30.56,
-                        "role_score": {
-                            "status": 25.0,
-                            "impact": 16.0
-                        }
-                    },
-                    {
-                        "source_key": "geologi",
-                        "organization": "Badan Geologi",
-                        "url": "https://geologi.esdm.go.id/psg",
-                        "title": "Profil PSG | Portal Layanan Satu Pintu Badan Geologi",
-                        "date": "2026-12-05",
-                        "discovery_method": "linked_page",
-                        "relevance_score": 30.56,
-                        "role_score": {
-                            "status": 0.0,
-                            "impact": 14.0
-                        }
-                    },
-                    {
-                        "source_key": "geologi",
-                        "organization": "Badan Geologi",
-                        "url": "https://www.esdm.go.id/id/media-center/arsip-berita/mk-batalkan-uu-no-20-tahun-2002-tentang-ketenagalistrikan",
-                        "title": "Kementerian ESDM RI - Media Center - Arsip Berita - MK Batalkan UU No 20 Tahun 2002 tentang Ketenagalistrikan",
-                        "date": "2026-12-03",
-                        "discovery_method": "sitemap",
-                        "relevance_score": 30.42,
-                        "role_score": {
-                            "status": 0.0,
-                            "impact": 2.0
-                        }
-                    },
-                    {
-                        "source_key": "geologi",
-                        "organization": "Badan Geologi",
                         "url": "https://magma.vsi.esdm.go.id/",
                         "title": "MAGMA Indonesia",
                         "date": "2016-11-11",
@@ -566,11 +525,63 @@
                     {
                         "source_key": "geologi",
                         "organization": "Badan Geologi",
+                        "url": "https://geologi.esdm.go.id/",
+                        "title": "kompas di bawah permukaan: play map dan arah ...",
+                        "date": "2026-12-05",
+                        "discovery_method": "linked_page",
+                        "relevance_score": 29.81,
+                        "role_score": {
+                            "status": 25.0,
+                            "impact": 16.0
+                        }
+                    },
+                    {
+                        "source_key": "geologi",
+                        "organization": "Badan Geologi",
+                        "url": "https://geologi.esdm.go.id/",
+                        "title": "kompas di bawah permukaan: play map dan arah ...",
+                        "date": "2026-12-05",
+                        "discovery_method": "linked_page",
+                        "relevance_score": 29.81,
+                        "role_score": {
+                            "status": 25.0,
+                            "impact": 16.0
+                        }
+                    },
+                    {
+                        "source_key": "geologi",
+                        "organization": "Badan Geologi",
+                        "url": "https://geologi.esdm.go.id/psg",
+                        "title": "Profil PSG | Portal Layanan Satu Pintu Badan Geologi",
+                        "date": "2026-12-05",
+                        "discovery_method": "linked_page",
+                        "relevance_score": 29.81,
+                        "role_score": {
+                            "status": 0.0,
+                            "impact": 14.0
+                        }
+                    },
+                    {
+                        "source_key": "geologi",
+                        "organization": "Badan Geologi",
+                        "url": "https://www.esdm.go.id/id/media-center/arsip-berita/mk-batalkan-uu-no-20-tahun-2002-tentang-ketenagalistrikan",
+                        "title": "Kementerian ESDM RI - Media Center - Arsip Berita - MK Batalkan UU No 20 Tahun 2002 tentang Ketenagalistrikan",
+                        "date": "2026-12-03",
+                        "discovery_method": "sitemap",
+                        "relevance_score": 29.66,
+                        "role_score": {
+                            "status": 0.0,
+                            "impact": 2.0
+                        }
+                    },
+                    {
+                        "source_key": "geologi",
+                        "organization": "Badan Geologi",
                         "url": "https://geologi.esdm.go.id/mg",
                         "title": "Profil MG | Portal Layanan Satu Pintu Badan Geologi",
                         "date": "2026-12-04",
                         "discovery_method": "linked_page",
-                        "relevance_score": 29.81,
+                        "relevance_score": 29.06,
                         "role_score": {
                             "status": 0.0,
                             "impact": 8.0
@@ -583,7 +594,7 @@
                         "title": "Kementerian ESDM RI - Site",
                         "date": "2026-12-03",
                         "discovery_method": "linked_page",
-                        "relevance_score": 29.06,
+                        "relevance_score": 28.31,
                         "role_score": {
                             "status": 4.0,
                             "impact": 10.0
@@ -609,7 +620,7 @@
                         "title": "Profil PSDMBP | Portal Layanan Satu Pintu Badan Geologi",
                         "date": "2026-11-30",
                         "discovery_method": "linked_page",
-                        "relevance_score": 26.81,
+                        "relevance_score": 26.06,
                         "role_score": {
                             "status": 0.0,
                             "impact": 8.0
@@ -661,7 +672,7 @@
                         "title": "Profil SBG | Portal Layanan Satu Pintu Badan Geologi",
                         "date": "2026-11-12",
                         "discovery_method": "linked_page",
-                        "relevance_score": 16.31,
+                        "relevance_score": 15.56,
                         "role_score": {
                             "status": 2.0,
                             "impact": 8.0
@@ -717,7 +728,7 @@
                         "organization": "BMKG",
                         "url": "https://bbmkg2.bmkg.go.id/siaran_pers/risiko-tsunami-non-tektonik-terkait-aktivitas-gunung-anak-krakatau/",
                         "title": "Risiko Tsunami Non Tektonik Terkait Aktivitas Gunung Anak Krakatau",
-                        "date": "2026-12-05",
+                        "date": "2026-12-06",
                         "discovery_method": "linked_page",
                         "relevance_score": 320.16,
                         "role_score": {
@@ -730,7 +741,7 @@
                         "organization": "BMKG",
                         "url": "https://bbmkg2.bmkg.go.id/berita/tingkatkan-akuntabilitas-dan-transparansi-pengelolaan-keuangan-bmkg-bbmkg-wilayah-ii-melaksanakan-rekonsiliasi-laporan-keuangan-semester-i-tahun-anggaran-2024/",
                         "title": "Tingkatkan Akuntabilitas dan Transparansi Pengelolaan Keuangan: BBMKG Wilayah II Melaksanakan Rekonsiliasi Laporan Keuangan Semester I TA 2024",
-                        "date": "2026-12-05",
+                        "date": "2026-12-06",
                         "discovery_method": "sitemap",
                         "relevance_score": 62.51,
                         "role_score": {
@@ -745,7 +756,7 @@
                         "title": "Analisis Kondisi Cuaca Terkait Kejadian Pohon Tumbang di Kab. Serang Tanggal 01 April 2023",
                         "date": "2026-12-07",
                         "discovery_method": "sitemap",
-                        "relevance_score": 61.2,
+                        "relevance_score": 61.01,
                         "role_score": {
                             "aviation": 6.0,
                             "impact": 30.0
@@ -756,7 +767,7 @@
                         "organization": "BMKG",
                         "url": "https://bbmkg2.bmkg.go.id/berita/iowave-2023-sistem-respon-peringatan-dini-tsunami-di-sukabumi-perlu-ditingkatkan/",
                         "title": "IOWAVE 2023: Sistem Respon Peringatan Dini Tsunami di Sukabumi Perlu Ditingkatkan",
-                        "date": "2026-12-05",
+                        "date": "2026-12-06",
                         "discovery_method": "sitemap",
                         "relevance_score": 60.71,
                         "role_score": {
@@ -769,7 +780,7 @@
                         "organization": "BMKG",
                         "url": "https://bbmkg2.bmkg.go.id/berita/tingkatkan-ilmu-cuaca-iklim-gempabumi-dan-tsunami-bbmkg-wilayah-ii-menerima-kunjungan-siswa-siswi-sd-islam-abais-pamulang/",
                         "title": "Pengenalan Informasi Cuaca, Iklim, Gempabumi dan Tsunami: BBMKG Wilayah II Menerima Kunjungan Siswa-Siswi SD Islam ABAIS Pamulang",
-                        "date": "2026-12-05",
+                        "date": "2026-12-06",
                         "discovery_method": "sitemap",
                         "relevance_score": 60.26,
                         "role_score": {
@@ -782,7 +793,7 @@
                         "organization": "BMKG",
                         "url": "https://bbmkg2.bmkg.go.id/berita/tingkatkan-literasi-cuaca-iklim-gempabumi-dan-tsunami-bbmkg-wilayah-ii-menerima-kunjungan-siswa-siswi-sd-islam-terpadu-al-ummah/",
                         "title": "Tingkatkan Literasi Cuaca, Iklim, Gempabumi dan Tsunami: BBMKG Wilayah II Menerima Kunjungan Siswa-Siswi SD Islam Terpadu Al-Ummah",
-                        "date": "2026-12-05",
+                        "date": "2026-12-06",
                         "discovery_method": "sitemap",
                         "relevance_score": 60.26,
                         "role_score": {
@@ -795,7 +806,7 @@
                         "organization": "BMKG",
                         "url": "https://bbmkg2.bmkg.go.id/berita/tingkatkan-kesiapsiagaan-bencana-bbmkg-wilayah-ii-selenggarakan-seminar-informasi-cuaca-iklim-gempabumi-dan-tsunami-ramah-disabilitas/",
                         "title": "Tingkatkan Kesiapsiagaan Bencana: BBMKG Wilayah II Selenggarakan Seminar Informasi Cuaca, Iklim, Gempabumi, dan Tsunami Ramah Disabilitas",
-                        "date": "2026-12-05",
+                        "date": "2026-12-06",
                         "discovery_method": "sitemap",
                         "relevance_score": 60.26,
                         "role_score": {
@@ -808,7 +819,7 @@
                         "organization": "BMKG",
                         "url": "https://bbmkg2.bmkg.go.id/berita/tingkatkan-literasi-cuaca-iklim-dan-gempabumi-bbmkg-wilayah-ii-menerima-kunjungan-siswa-siswi-smp-islam-terpadu-asy-syukriyyah-kota-tangerang/",
                         "title": "Tingkatkan Literasi Cuaca, Iklim, dan Gempabumi: BBMKG Wilayah II Menerima Kunjungan Siswa-Siswi SMP Islam Terpadu Asy Syukriyyah Kota Tangerang",
-                        "date": "2026-12-05",
+                        "date": "2026-12-06",
                         "discovery_method": "sitemap",
                         "relevance_score": 60.26,
                         "role_score": {
@@ -821,7 +832,7 @@
                         "organization": "BMKG",
                         "url": "https://bbmkg2.bmkg.go.id/berita/tingkatkan-kualitas-pendidikan-dan-kompetensi-balai-besar-meteorologi-klimatologi-dan-geofisika-wilayah-ii-jalin-kerja-sama-dengan-universitas-pamulang/",
                         "title": "Tingkatkan Kualitas Pendidikan dan Kompetensi: Balai Besar Meteorologi Klimatologi dan Geofisika Wilayah II Jalin Kerja Sama dengan Universitas Pamulang",
-                        "date": "2026-12-05",
+                        "date": "2026-12-06",
                         "discovery_method": "sitemap",
                         "relevance_score": 60.26,
                         "role_score": {
@@ -834,7 +845,7 @@
                         "organization": "BMKG",
                         "url": "https://bbmkg2.bmkg.go.id/berita/slg-kabupaten-sintang-2026/",
                         "title": "Sekolah Lapang Gempabumi Kabupaten Sintang 2026: Perkuat Kesiapsiagaan Lintas Sektor, Bangun Ketangguhan Masyarakat Sintang",
-                        "date": "2026-12-05",
+                        "date": "2026-12-06",
                         "discovery_method": "sitemap",
                         "relevance_score": 58.91,
                         "role_score": {
@@ -847,7 +858,7 @@
                         "organization": "BMKG",
                         "url": "https://bbmkg2.bmkg.go.id/dipa/dipa-bmkkg-2018/",
                         "title": "DIPA BMKKG 2018",
-                        "date": "2026-12-05",
+                        "date": "2026-12-06",
                         "discovery_method": "sitemap",
                         "relevance_score": 31.91,
                         "role_score": {
@@ -860,7 +871,7 @@
                         "organization": "BMKG",
                         "url": "https://bbmkg2.bmkg.go.id/dipa/dipa-bmkkg-2017/",
                         "title": "DIPA BMKKG 2017",
-                        "date": "2026-12-05",
+                        "date": "2026-12-06",
                         "discovery_method": "sitemap",
                         "relevance_score": 31.91,
                         "role_score": {
@@ -873,7 +884,7 @@
                         "organization": "BMKG",
                         "url": "https://bbmkg2.bmkg.go.id/dipa/dipa-bmkkg-2016/",
                         "title": "DIPA BMKKG 2016",
-                        "date": "2026-12-05",
+                        "date": "2026-12-06",
                         "discovery_method": "sitemap",
                         "relevance_score": 31.91,
                         "role_score": {
@@ -886,7 +897,7 @@
                         "organization": "BMKG",
                         "url": "https://bbmkg2.bmkg.go.id/dipa/dipa-bmkkg-2015/",
                         "title": "DIPA BMKKG 2015",
-                        "date": "2026-12-05",
+                        "date": "2026-12-06",
                         "discovery_method": "sitemap",
                         "relevance_score": 31.91,
                         "role_score": {
@@ -899,7 +910,7 @@
                         "organization": "BMKG",
                         "url": "https://bbmkg2.bmkg.go.id/dipa/dipa-bmkkg-2014/",
                         "title": "DIPA BMKKG 2014",
-                        "date": "2026-12-05",
+                        "date": "2026-12-06",
                         "discovery_method": "sitemap",
                         "relevance_score": 31.91,
                         "role_score": {
@@ -912,7 +923,7 @@
                         "organization": "BMKG",
                         "url": "https://bbmkg2.bmkg.go.id/dipa/dipa-bmkkg-2013/",
                         "title": "DIPA BMKKG 2013",
-                        "date": "2026-12-05",
+                        "date": "2026-12-06",
                         "discovery_method": "sitemap",
                         "relevance_score": 31.91,
                         "role_score": {
@@ -925,7 +936,7 @@
                         "organization": "BMKG",
                         "url": "https://bbmkg2.bmkg.go.id/lakip/lakip-bmkg-2021/",
                         "title": "LAKIP BBMKG Wilayah II Tahun 2021",
-                        "date": "2026-12-05",
+                        "date": "2026-12-06",
                         "discovery_method": "sitemap",
                         "relevance_score": 31.91,
                         "role_score": {
@@ -938,7 +949,7 @@
                         "organization": "BMKG",
                         "url": "https://bbmkg2.bmkg.go.id/lakip/lakip-bmkg-2022/",
                         "title": "LAKIP BBMKG Wilayah II Tahun 2022",
-                        "date": "2026-12-05",
+                        "date": "2026-12-06",
                         "discovery_method": "sitemap",
                         "relevance_score": 31.91,
                         "role_score": {
@@ -955,10 +966,131 @@
                     "https://www.kemenhub.go.id",
                     "https://dephub.go.id"
                 ],
-                "discovery_search_urls": [],
+                "discovery_search_urls": [
+                    "https://www.kemenhub.go.id/search?keyword=Anak+Krakatau",
+                    "https://www.kemenhub.go.id/search?keyword=Gunung+Anak+Krakatau"
+                ],
                 "sitemap_count": 0,
-                "candidate_count": 0,
-                "candidates": []
+                "candidate_count": 9,
+                "candidates": [
+                    {
+                        "source_key": "kemenhub",
+                        "organization": "Kementerian Perhubungan",
+                        "url": "https://www.kemenhub.go.id/post/read/sejumlah-bandara-masih-terdampak-abu-vulkanik-gunung-anak-krakatau,-kemenhub-siapkan-bandara-alternatif",
+                        "title": "Berita Umum",
+                        "date": null,
+                        "discovery_method": "linked_page",
+                        "relevance_score": 216.0,
+                        "role_score": {
+                            "aviation": 67.0,
+                            "impact": 30.0
+                        }
+                    },
+                    {
+                        "source_key": "kemenhub",
+                        "organization": "Kementerian Perhubungan",
+                        "url": "https://www.kemenhub.go.id/post/read/menhub-dudy--sejumlah-bandara-terdampak-abu-vulkanik-gunung-anak-krakatau-kembali-dibuka",
+                        "title": "Berita Umum",
+                        "date": null,
+                        "discovery_method": "linked_page",
+                        "relevance_score": 186.0,
+                        "role_score": {
+                            "aviation": 39.0,
+                            "impact": 14.0
+                        }
+                    },
+                    {
+                        "source_key": "kemenhub",
+                        "organization": "Kementerian Perhubungan",
+                        "url": "https://www.kemenhub.go.id/post/read/dampak-abu-vulkanik-gunung-anak-krakatau,-empat-layanan-penerbangan-sudah-beralih-ke-bandara-kertajati",
+                        "title": "Berita Umum",
+                        "date": null,
+                        "discovery_method": "linked_page",
+                        "relevance_score": 186.0,
+                        "role_score": {
+                            "aviation": 49.0,
+                            "impact": 18.0
+                        }
+                    },
+                    {
+                        "source_key": "kemenhub",
+                        "organization": "Kementerian Perhubungan",
+                        "url": "https://www.kemenhub.go.id/post/read/menhub-dudy--keselamatan-utama,-dampak-erupsi-gunung-anak-krakatau-terus-dimonitor",
+                        "title": "Berita Umum",
+                        "date": "2026-09-06",
+                        "discovery_method": "linked_page",
+                        "relevance_score": 170.4,
+                        "role_score": {
+                            "aviation": 49.0,
+                            "impact": 18.0
+                        }
+                    },
+                    {
+                        "source_key": "kemenhub",
+                        "organization": "Kementerian Perhubungan",
+                        "url": "https://ppid.dephub.go.id/informasi-serta-merta/index",
+                        "title": "Informasi Serta Merta",
+                        "date": "2026-09-07",
+                        "discovery_method": "linked_page",
+                        "relevance_score": 153.0,
+                        "role_score": {
+                            "aviation": 67.0,
+                            "impact": 38.0
+                        }
+                    },
+                    {
+                        "source_key": "kemenhub",
+                        "organization": "Kementerian Perhubungan",
+                        "url": "https://www.kemenhub.go.id/post/read/penutupan-delapan-bandara-imbas-erupsi-gunung-anak-krakatau-diperpanjang,-menhub-dudy--keselamatan-jadi-prioritas-utama",
+                        "title": "Berita Umum",
+                        "date": "2026-09-07",
+                        "discovery_method": "linked_page",
+                        "relevance_score": 152.4,
+                        "role_score": {
+                            "aviation": 24.0,
+                            "impact": 8.0
+                        }
+                    },
+                    {
+                        "source_key": "kemenhub",
+                        "organization": "Kementerian Perhubungan",
+                        "url": "https://www.kemenhub.go.id/post/read/menhub-dudy--127,78-juta-orang-berpotensi-lakukan-perjalanan-pada-nataru-2026-2027",
+                        "title": "Berita Umum",
+                        "date": "2027-01-05",
+                        "discovery_method": "linked_page",
+                        "relevance_score": 31.95,
+                        "role_score": {
+                            "aviation": 0.0,
+                            "impact": 6.0
+                        }
+                    },
+                    {
+                        "source_key": "kemenhub",
+                        "organization": "Kementerian Perhubungan",
+                        "url": "https://www.kemenhub.go.id/post/read/menhub-dudy-ajak-masyarakat-manfaatkan-program-mudik-gratis-nataru-2026-2027",
+                        "title": "Berita Umum",
+                        "date": "2026-12-30",
+                        "discovery_method": "linked_page",
+                        "relevance_score": 31.95,
+                        "role_score": {
+                            "aviation": 8.0,
+                            "impact": 2.0
+                        }
+                    },
+                    {
+                        "source_key": "kemenhub",
+                        "organization": "Kementerian Perhubungan",
+                        "url": "https://www.kemenhub.go.id/post/kategori/liputan-khusus",
+                        "title": "Liputan Khusus",
+                        "date": "2026-12-03",
+                        "discovery_method": "linked_page",
+                        "relevance_score": 28.31,
+                        "role_score": {
+                            "aviation": 36.0,
+                            "impact": 26.0
+                        }
+                    }
+                ]
             },
             {
                 "source_key": "kemenkes",
@@ -1227,8 +1359,20 @@
                 ],
                 "discovery_search_urls": [],
                 "sitemap_count": 0,
-                "candidate_count": 9,
+                "candidate_count": 14,
                 "candidates": [
+                    {
+                        "source_key": "nadma",
+                        "organization": "NADMA / MetMalaysia",
+                        "url": "https://www.nadma.gov.my/bi/media-en/news",
+                        "title": "Portal NADMA - News",
+                        "date": "2026-12-01",
+                        "discovery_method": "configured_listing",
+                        "relevance_score": 27.06,
+                        "role_score": {
+                            "impact": 0.0
+                        }
+                    },
                     {
                         "source_key": "nadma",
                         "organization": "NADMA / MetMalaysia",
@@ -1236,43 +1380,7 @@
                         "title": "Portal NADMA - Berita",
                         "date": "2026-12-01",
                         "discovery_method": "linked_page",
-                        "relevance_score": 27.81,
-                        "role_score": {
-                            "impact": 0.0
-                        }
-                    },
-                    {
-                        "source_key": "nadma",
-                        "organization": "NADMA / MetMalaysia",
-                        "url": "https://www.nadma.gov.my/bm/media-2/berita/7704-new-housing-projects-face-tighter-flood-control-requirements-under-proposed-kpkt-guidelines",
-                        "title": "Portal NADMA - New housing projects face tighter flood-control requirements under proposed KPKT guidelines",
-                        "date": "2026-12-01",
-                        "discovery_method": "linked_page",
-                        "relevance_score": 27.8,
-                        "role_score": {
-                            "impact": 0.0
-                        }
-                    },
-                    {
-                        "source_key": "nadma",
-                        "organization": "NADMA / MetMalaysia",
-                        "url": "https://www.nadma.gov.my/bm/media-2/berita/7701-parlimen-pembangunan-baharu-tak-boleh-pindah-beban-saliran-air-ke-kejiranan-sedia-ada-aiman-athirah",
-                        "title": "Portal NADMA - PARLIMEN: Pembangunan baharu tak boleh pindah beban saliran air ke kejiranan sedia ada - Aiman Athirah",
-                        "date": "2026-12-01",
-                        "discovery_method": "linked_page",
-                        "relevance_score": 27.8,
-                        "role_score": {
-                            "impact": 0.0
-                        }
-                    },
-                    {
-                        "source_key": "nadma",
-                        "organization": "NADMA / MetMalaysia",
-                        "url": "https://www.nadma.gov.my/bm/media-2/berita/7702-parlimen-pembangunan-baharu-tak-boleh-pindah-beban-saliran-air-ke-kejiranan-sedia-ada-aiman-athirah-2",
-                        "title": "Portal NADMA - PARLIMEN: Pembangunan baharu tak boleh pindah beban saliran air ke kejiranan sedia ada - Aiman Athirah",
-                        "date": "2026-12-01",
-                        "discovery_method": "linked_page",
-                        "relevance_score": 27.8,
+                        "relevance_score": 27.06,
                         "role_score": {
                             "impact": 0.0
                         }
@@ -1284,7 +1392,19 @@
                         "title": "Portal NADMA - 𝐔𝐉𝐈𝐀𝐍 𝐒𝐈𝐌𝐔𝐋𝐀𝐒𝐈 𝐌𝐲𝐒𝐢𝐫𝐞𝐧 𝐃𝐈 𝐒𝐄𝐋𝐔𝐑𝐔𝐇 𝐍𝐄𝐆𝐀𝐑𝐀 𝐃𝐈𝐋𝐀𝐊𝐒𝐀𝐍𝐀𝐊𝐀𝐍 𝐃𝐈 𝐍𝐃𝐂𝐂",
                         "date": "2026-11-30",
                         "discovery_method": "linked_page",
-                        "relevance_score": 27.51,
+                        "relevance_score": 26.76,
+                        "role_score": {
+                            "impact": 0.0
+                        }
+                    },
+                    {
+                        "source_key": "nadma",
+                        "organization": "NADMA / MetMalaysia",
+                        "url": "https://www.nadma.gov.my/bi/media-en/media-en",
+                        "title": "Portal NADMA - Media",
+                        "date": "2026-11-30",
+                        "discovery_method": "linked_page",
+                        "relevance_score": 26.31,
                         "role_score": {
                             "impact": 0.0
                         }
@@ -1296,7 +1416,7 @@
                         "title": "Portal NADMA - Program dan Aktiviti",
                         "date": "2026-11-30",
                         "discovery_method": "linked_page",
-                        "relevance_score": 27.06,
+                        "relevance_score": 26.31,
                         "role_score": {
                             "impact": 0.0
                         }
@@ -1308,7 +1428,7 @@
                         "title": "Portal NADMA - 𝐌𝐂𝐌𝐂 𝐃𝐀𝐍 𝐍𝐀𝐃𝐌𝐀 𝐏𝐄𝐑𝐊𝐔𝐊𝐔𝐇 𝐊𝐄𝐑𝐉𝐀𝐒𝐀𝐌𝐀 𝐌𝐄𝐌𝐀𝐍𝐓𝐀𝐏𝐊𝐀𝐍 𝐒𝐈𝐒𝐓𝐄𝐌 𝐀𝐌𝐀𝐑𝐀𝐍 𝐀𝐖𝐀𝐋 𝐁𝐄𝐍𝐂𝐀𝐍𝐀 𝐌𝐘𝐒𝐈𝐑𝐄𝐍",
                         "date": "2026-11-26",
                         "discovery_method": "linked_page",
-                        "relevance_score": 24.52,
+                        "relevance_score": 23.77,
                         "role_score": {
                             "impact": 0.0
                         }
@@ -1320,7 +1440,19 @@
                         "title": "Portal NADMA - 𝐍𝐀𝐃𝐌𝐀 𝐏𝐄𝐑𝐊𝐀𝐒𝐀 𝐏𝐑𝐎𝐒𝐄𝐃𝐔𝐑 𝐎𝐏𝐄𝐑𝐀𝐒𝐈 𝐃𝐀𝐍 𝐏𝐄𝐍𝐆𝐄𝐍𝐃𝐀𝐋𝐈𝐀𝐍 𝐁𝐄𝐍𝐂𝐀𝐍𝐀 𝐍𝐄𝐆𝐀𝐑𝐀",
                         "date": "2026-11-26",
                         "discovery_method": "linked_page",
-                        "relevance_score": 24.52,
+                        "relevance_score": 23.77,
+                        "role_score": {
+                            "impact": 0.0
+                        }
+                    },
+                    {
+                        "source_key": "nadma",
+                        "organization": "NADMA / MetMalaysia",
+                        "url": "https://www.nadma.gov.my/bi/media-en/gallery",
+                        "title": "Portal NADMA - Gallery",
+                        "date": "2026-11-26",
+                        "discovery_method": "linked_page",
+                        "relevance_score": 23.33,
                         "role_score": {
                             "impact": 0.0
                         }
@@ -1332,7 +1464,67 @@
                         "title": "Portal NADMA - Infografik",
                         "date": "2026-11-26",
                         "discovery_method": "linked_page",
-                        "relevance_score": 24.08,
+                        "relevance_score": 23.33,
+                        "role_score": {
+                            "impact": 0.0
+                        }
+                    },
+                    {
+                        "source_key": "nadma",
+                        "organization": "NADMA / MetMalaysia",
+                        "url": "https://www.nadma.gov.my/bi/media-en/news?shem=aimgspe,&start=5",
+                        "title": "Portal NADMA - News",
+                        "date": "2026-11-17",
+                        "discovery_method": "linked_page",
+                        "relevance_score": 16.82,
+                        "role_score": {
+                            "impact": 0.0
+                        }
+                    },
+                    {
+                        "source_key": "nadma",
+                        "organization": "NADMA / MetMalaysia",
+                        "url": "https://www.nadma.gov.my/bi/media-en/news?shem=aimgspe,&start=10",
+                        "title": "Portal NADMA - News",
+                        "date": "2026-11-17",
+                        "discovery_method": "linked_page",
+                        "relevance_score": 16.77,
+                        "role_score": {
+                            "impact": 2.0
+                        }
+                    },
+                    {
+                        "source_key": "nadma",
+                        "organization": "NADMA / MetMalaysia",
+                        "url": "https://www.nadma.gov.my/bi/media-en/news?shem=aimgspe,&start=15",
+                        "title": "Portal NADMA - News",
+                        "date": "2026-11-17",
+                        "discovery_method": "linked_page",
+                        "relevance_score": 16.76,
+                        "role_score": {
+                            "impact": 0.0
+                        }
+                    },
+                    {
+                        "source_key": "nadma",
+                        "organization": "NADMA / MetMalaysia",
+                        "url": "https://www.nadma.gov.my/bi/media-en/news?shem=aimgspe,&start=20",
+                        "title": "Portal NADMA - News",
+                        "date": "2026-11-14",
+                        "discovery_method": "linked_page",
+                        "relevance_score": 14.39,
+                        "role_score": {
+                            "impact": 0.0
+                        }
+                    },
+                    {
+                        "source_key": "nadma",
+                        "organization": "NADMA / MetMalaysia",
+                        "url": "https://www.nadma.gov.my/bi/media-en/news?shem=aimgspe,&start=25",
+                        "title": "Portal NADMA - News",
+                        "date": "2026-11-14",
+                        "discovery_method": "linked_page",
+                        "relevance_score": 14.38,
                         "role_score": {
                             "impact": 0.0
                         }
